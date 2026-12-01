@@ -1,7 +1,7 @@
 # Ambiente validado: Windows x64, Python 3.13.
 # Atualize e audite o conjunto ao alterar dependências.
 blinker==1.9.0
-certifi==2026.10.23
+certifi==2026.11.20
 charset-normalizer==3.5.2
 click==8.5.0
 Flask==3.1.3
